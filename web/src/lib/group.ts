@@ -110,8 +110,8 @@ export const groupBusinesses: GroupBusiness[] = [
   },
   {
     id: "transport",
-    nameEn: "Bhairavnath Transport & Company",
-    nameMr: "भैरवनाथ ट्रान्सपोर्ट अँड कंपनी",
+    nameEn: "Saikrupa Transport and Logistics",
+    nameMr: "साईकृपा ट्रान्सपोर्ट अँड लॉजिस्टिक्स",
     categoryEn: "Heavy Logistics & Cargo Fleet",
     categoryMr: "लॉजिस्टिक्स व अवजड वाहतूक",
     tagEn: "Material Logistics Fleet",
